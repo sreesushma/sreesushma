@@ -9,8 +9,8 @@ AI Engineer focused on building practical machine learning systems that transfor
 ### AI Resume ↔ Job Description Matcher
 Interactive NLP application that evaluates candidate–role alignment using TF-IDF and cosine similarity.
 
-🔗 Portfolio: <your portfolio link>  
-💻 Code: <repo link>  
+🔗 Portfolio: https://sreesushma.github.io/ai-portfolio-sree/
+💻 Code: https://github.com/sreesushma/resume-matcher-webapp
 
 ✔ End-to-end ML pipeline  
 ✔ Interpretable similarity scoring  
@@ -50,5 +50,5 @@ Model deployment workflows
 ## 📫 Connect With Me
 
 LinkedIn: https://www.linkedin.com/in/sree-sushma-damineni  
-Portfolio: <your portfolio link>
+Portfolio: https://sreesushma.github.io/ai-portfolio-sree/
 
