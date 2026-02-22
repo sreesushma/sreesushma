@@ -1,13 +1,14 @@
 # Hi, I'm Sree 👋
 
 AI Engineer focused on building practical machine learning systems that transform real-world data into actionable insights.
+Industry training experience in software engineering and ML systems through programs at Brillio and Hexaware Technologies.
 
 ---
 
 ## 🚀 Featured Project
 
 ### AI Resume ↔ Job Description Matcher
-Interactive NLP application that evaluates candidate–role alignment using TF-IDF and cosine similarity.
+Deployed NLP web application that evaluates resume–job alignment and identifies skill gaps using TF-IDF vectorization and cosine similarity.
 
 🔗 Portfolio: https://sreesushma.github.io/ai-portfolio-sree/
 💻 Code: https://github.com/sreesushma/resume-matcher-webapp
@@ -17,6 +18,7 @@ Interactive NLP application that evaluates candidate–role alignment using TF-I
 ✔ Interpretable similarity scoring  
 ✔ Interactive web application  
 ✔ Real-world decision support use case  
+✔ Cloud-deployed ML application with real-time inference
 
 ---
 
@@ -26,7 +28,8 @@ Machine Learning
 Natural Language Processing  
 Python  
 Data Analysis  
-Model Evaluation  
+Model Evaluation 
+Focus: Deployable ML pipelines, NLP-based decision support systems, and interpretable AI applications.
 
 Libraries: scikit-learn, TensorFlow, PyTorch, Pandas, NumPy  
 Tools: Flask, Git, AWS, Azure  
@@ -35,7 +38,7 @@ Tools: Flask, Git, AWS, Azure
 
 ## 🎓 Education
 
-Master’s in Computer Science  
+M.S. Computer Science (Machine Learning Focus)
 University of Missouri–Kansas City
 
 ---
@@ -52,4 +55,6 @@ Model deployment workflows
 
 LinkedIn: https://www.linkedin.com/in/sree-sushma-damineni  
 Portfolio: https://sreesushma.github.io/ai-portfolio-sree/
+
+Open to entry-level AI Engineer / Machine Learning Engineer roles.
 
