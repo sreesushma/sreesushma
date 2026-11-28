@@ -53,7 +53,6 @@ Model deployment workflows
 
 ## 📫 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/sree-sushma-damineni  
 Portfolio: https://sreesushma.github.io/ai-portfolio-sree/
 
 Open to entry-level AI Engineer / Machine Learning Engineer roles.
